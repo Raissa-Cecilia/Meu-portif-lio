@@ -1,0 +1,145 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+     scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory; /* MAGIA do scroll suave */
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.container{
+    display: grid;
+    grid-template-rows: repeat(4,100vh) ;
+}
+
+.secao{
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 640px 1fr;
+    grid-template-rows: 100px 150px 1fr 80px;
+    align-items: start;
+    scroll-snap-align: start; 
+}
+
+.navegacao{
+    grid-column: 2;
+    grid-row: 1/2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 515px;
+}
+
+li{
+    list-style: none;
+    display: inline;
+}
+
+.linkNav{
+    color: #15409c;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 1.2rem;
+    margin-right: 25px;
+}
+
+.linkNav:hover{
+    background-color: #313c57;
+    transition: 0.2s ease;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.foto{
+    grid-column: 1;
+    grid-row: 2/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.foto img{
+    border-radius: 50%;
+    object-fit: cover;
+    height: 500px;
+    width: 500px;
+}
+
+.linkdin {  
+    grid-column: 1;
+    grid-row: 3/4;
+    margin-top: 390px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    
+}
+
+.linkdin a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 30px 50px;
+    background: #091C47;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.linkdin a:hover {
+    background: #313c57;
+    color: white;
+    transform: scale(1.05);
+}
+
+.titulo{
+    grid-column: 2;
+    grid-row: 2/3;
+}
+
+.apresentacao{
+    grid-column: 2;
+    grid-row: 3/4;
+}
+
+#inicio{
+    background-color: #06132F;
+}
+
+#habilidades{
+    background-color:#091C47;
+}
+
+#projetos{
+    background-color:#0C255E;
+}
+
+#conclusao{
+    background-color: #0F2F76;
+}
+
+h1{
+    font-size: 3.5rem;
+     margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+        
+
+.secao{
+    transition: background-color 0.5s ease;
+}
